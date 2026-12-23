@@ -18,22 +18,22 @@
     "node": ">=26"
   },
   "dependencies": {
-    "@tauri-apps/api": "^2.12.4",
-    "lucide-react": "^1.55.0",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0"
+    "@tauri-apps/api": "^2.13.0",
+    "lucide-react": "^1.94.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@tauri-apps/cli": "^2.12.3",
-    "@types/node": "^26.6.5",
-    "@types/react": "^19.3.0",
+    "@tauri-apps/cli": "^2.13.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.2",
-    "knip": "^6.41.0",
-    "prettier": "^3.9.10",
-    "sharp": "^0.35.5",
-    "typescript": "^7.0.2",
-    "vite": "^8.3.4"
+    "@vitejs/plugin-react": "^6.3.1",
+    "knip": "^6.57.0",
+    "prettier": "^3.10.3",
+    "sharp": "^0.35.6",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
   },
   "license": "MIT",
   "repository": {
